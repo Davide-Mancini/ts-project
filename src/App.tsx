@@ -13,6 +13,7 @@ function App() {
   <MyNavbar/>
   <Routes>
     <Route path='/dettaglio/:id' element={<MyDetails/>}/>
+    
     <Route path='/' element={<FetchComponent/>}/>
   
   </Routes>

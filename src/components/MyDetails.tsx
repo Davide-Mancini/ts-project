@@ -36,8 +36,10 @@ useEffect(()=>{
                 <Col>
                     <h1>{newsSingola?.title}</h1>
                     <h5>{newsSingola?.summary}</h5>
+                     <a href={newsSingola?.url}><p>Articolo Completo</p></a>
                     <img src={newsSingola?.image_url} alt="" className=" w-100"/>
                     <p className=" text-end"><small >{newsSingola?.published_at}</small></p>
+                    <p className=" text-end"><small >{newsSingola?.authors[0].name}</small></p>
                     {/* <Card style={{ width: '18rem' }}>
                        <Card.Img variant="top" src={newsSingola?.image_url} />
                        <Card.Body>
